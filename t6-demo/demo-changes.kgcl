@@ -1,0 +1,2 @@
+create class <http://example.invalid/ontologies/pizza/2005/10/18/pizza.owl#DemoPizza> 'demo pizza'
+create edge <http://example.invalid/ontologies/pizza/2005/10/18/pizza.owl#DemoPizza> rdfs:subClassOf <http://example.invalid/ontologies/pizza/2005/10/18/pizza.owl#NamedPizza>

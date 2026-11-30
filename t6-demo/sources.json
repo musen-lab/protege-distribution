@@ -1,0 +1,40 @@
+{
+  "branch": "feat/T6_1-T6_3-T6_4-T6_5-kgcl-chat-integration",
+  "sources": [
+    {
+      "name": "protege",
+      "repository": "musen-lab/protege",
+      "commit": "14df65e3e607d0015e742df2a76f8af4d272309f",
+      "checkout": "protege-query-tools-59",
+      "branch": "feat/T6_1-T6_3-T6_4-T6_5-kgcl-chat-integration"
+    },
+    {
+      "name": "model",
+      "repository": "musen-lab/protege-llm-plugin",
+      "commit": "8c74b7d511d37ae678861c54b897e87c2fc5c36f",
+      "checkout": "protege-llm-plugin",
+      "branch": "main"
+    },
+    {
+      "name": "chat",
+      "repository": "musen-lab/protege-llm-chat-plugin",
+      "commit": "87f79cae094e23e267a6fb4f20849ed2ee3e3ec5",
+      "checkout": "protege-llm-chat-plugin",
+      "branch": "feat/T6_1-T6_3-T6_4-T6_5-kgcl-chat-integration"
+    },
+    {
+      "name": "ui",
+      "repository": "musen-lab/protege-ui-tools-plugin",
+      "commit": "aa09eab9cb0e180c4176a512074659fc1df3fb4e",
+      "checkout": "protege-ui-tools-plugin",
+      "branch": "feat/T6_1-T6_3-T6_4-T6_5-kgcl-chat-integration"
+    },
+    {
+      "name": "kgcl",
+      "repository": "musen-lab/protege-kgcl-plugin",
+      "commit": "44a5d180098b345a5a8de157b3ffa2095c6af05e",
+      "checkout": "protege-kgcl-plugin",
+      "branch": "feat/T6_1-T6_3-T6_4-T6_5-kgcl-chat-integration"
+    }
+  ]
+}

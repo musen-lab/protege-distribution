@@ -191,9 +191,9 @@ jobs:
           prefix="jhu-branch-${{ steps.version.outputs.slug }}-"
           mapfile -t stale < <(
             gh release list --repo "$GITHUB_REPOSITORY" --limit 100 \
-              --json tagName,createdAt,isPrerelease \
+              --json tagName,publishedAt,isPrerelease \
               --jq 'map(select(.isPrerelease and (.tagName | startswith("'"$prefix"'"))))
-                    | sort_by(.createdAt) | reverse | .['"$keep"':] | .[].tagName'
+                    | sort_by([.publishedAt, .tagName]) | reverse | .['"$keep"':] | .[].tagName'
           )
           if [ ${#stale[@]} -eq 0 ]; then
             echo "Nothing to prune for $prefix"
